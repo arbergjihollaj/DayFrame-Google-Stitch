@@ -1,0 +1,6 @@
+{
+  "name": "DayFrame",
+  "description": "A premium, glassmophic daily dashboard featuring calendar schedule, workout tracking with body highlighting, custom breathing cooldowns, settings configuration, and AI-powered news summaries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
